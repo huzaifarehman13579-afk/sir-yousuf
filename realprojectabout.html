@@ -1,0 +1,170 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        html {
+  scroll-behavior: smooth;
+}
+
+body{
+  margin: 0;
+  font-family: Arial;
+  background: url("https://png.pngtree.com/background/20250519/original/pngtree-beautiful-night-sky-with-stars-and-the-milky-way-galaxy-in-picture-image_16531676.jpg") center/cover no-repeat;
+  height: 100vh;
+}
+
+/* NAVBAR */
+.navbar{
+  display: flex;
+  align-items: center;
+  padding: 10px 20px;
+  position: sticky;
+  top: 0;
+  font-family: Georgia, 'Times New Roman', Times, serif;
+  background: rgba(0,0,0,0.7);
+  z-index: 1000;
+}
+
+.logo{
+  box-shadow:  0px 0px 10px blue;
+  color: white;
+  background: linear-gradient(to right, darkred, darkblue);
+  padding: 5px 15px;
+  border-radius: 10px;
+}
+.menu{
+  display: flex;
+  gap: 20px;
+  margin-left: 40px;
+}
+
+.menu a{
+  text-decoration: none;
+  color: white;
+  font-weight: bold;
+  transition: 1s ease;
+}
+
+.menu a:hover{
+  color: blue;
+}
+
+/* SEARCH */
+.search{
+  margin-left: auto;
+  display: flex;
+  background: linear-gradient(to right, aqua, blue);
+  border-radius: 20px;
+  overflow: hidden;
+}
+
+.search input{
+  border: none;
+  outline: none;
+  padding: 8px;
+  background: transparent;
+}
+
+.search button{
+  border: none;
+  background: transparent;
+  padding: 8px;
+  cursor: pointer;
+}
+.hero{
+  border: none;
+  /* border-radius: 10px; */
+  margin-top :300px; 
+  display: flex;
+  font-family:a;
+  -webkit-text-stroke:2px #00f7ff;
+  /* font-family: ; */
+  font-weight: bold;
+  font-size: 40px;
+  background: linear-gradient(70deg,aqua,blue,white);
+  -webkit-background-clip: text ;
+  -webkit-border-image: none;
+  -webkit-text-fill-color: transparent;
+}
+.playbutton{
+  /* border-radius: 30px; */
+  display: flex;
+  height: 50px;
+  margin-top: -50px;
+}
+.playbutton button{
+  background:linear-gradient(to left,aqua,blue,aqua) ;
+  color: lightblue;
+  cursor: pointer;
+  object-fit: cover;
+  font-family: 'Franklin Gothic Medium', 'Arial Narrow', Arial, sans-serif;
+  font-size: 30px;
+  padding: auto;
+  border-radius: 30px;
+  width: 500px;
+  transition: 1s ease;
+}
+button:hover{
+  transform: translateY(-5px);
+  color: black;
+  background-color:aqua;
+}
+.image{
+  overflow: hidden;
+  margin-top: 150px ;
+  float: right;
+  display: flex;
+  box-shadow: 0px 0px 90px blue;
+
+}
+.image img{
+  
+  border-radius: 10px;
+  display: flex;
+  width: 1000px;
+  height: 500px;
+}
+</style>
+</head>
+<body>
+
+    <div class="navbar">
+  
+  <h1 class="logo" >🎬NiGHFLiX</h1>
+
+  <div class="menu">
+    <a href="real.project.html">HOME</a>
+    <a href="realprojectabout.html">ABOUT</a>
+    <a href="realprojectservice.html">SERVICE</a>
+    <a href="#">DESIGN</a>
+    <a href="#Contact">CONTACT</a>
+  </div>
+
+  <div class="search">
+    <input type="text" placeholder="Search Movie/TV Show">
+    <button>🔍</button>
+  </div>
+</div>
+
+
+<div>
+  <div class="image">
+    <img src="https://s1.dmcdn.net/v/ZH0bK1fpfepzZWym2/x360">
+  </div>
+  
+</div>
+<div class="hero">
+  <h1>JAWAN THE BLOCKBUSTERMOVIE </h1>
+  
+</div>
+<div class="playbutton">
+<a><button>play</button>
+  </a>
+</div>
+
+
+</body>
+</html>
